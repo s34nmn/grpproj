@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice & Quizzes - EduLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1><a href="index.html">EduLearn</a></h1><nav>
+<nav>
+<a href="index.html">Home</a>
+<a href="allsubjects.html">Subjects</a>
+<a href="resources/allresources.html">Resources</a>
+<a href="people/alllegends.html">People</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>🧠 Practice & Assess</h2>
+<p>Test your knowledge with interactive quizzes across all subjects</p>
+</section>
+
+<section class="content">
+<div class="quiz-section">
+<h3>🧮 Mathematics Quiz</h3>
+<form>
+<p><strong>1. What is 25% of 80?</strong></p>
+<select class="q1">
+<option value="">Select answer</option>
+<option value="a">A) 15</option>
+<option value="b">B) 20</option>
+<option value="c">C) 25</option>
+</select>
+<p class="answer1" style="color: green; font-weight: bold; display: none;">✅ Correct: B) 20</p>
+
+<p><strong>2. Pythagoras theorem (3-4-5 triangle):</strong></p>
+<select class="q2">
+<option value="">Select answer</option>
+<option value="a">A) 3² + 4² = 7²</option>
+<option value="b">B) 3² + 4² = 5²</option>
+<option value="c">C) 5² + 4² = 3²</option>
+</select>
+<p class="answer2" style="color: green; font-weight: bold; display: none;">✅ Correct: B) 9 + 16 = 25</p>
+
+<button type="button" onclick="checkQuiz(this.form)">Check Answers</button>
+</form>
+</div>
+
+<div class="quiz-section">
+<h3>🔬 Science Quiz</h3>
+<form>
+<p><strong>1. What element has atomic number 6?</strong></p>
+<select class="q1">
+<option value="">Select answer</option>
+<option value="a">A) Oxygen</option>
+<option value="b">B) Carbon</option>
+<option value="c">C) Hydrogen</option>
+</select>
+<p class="answer1" style="color: green; font-weight: bold; display: none;">✅ Correct: B) Carbon</p>
+
+<p><strong>2. Newton's First Law:</strong></p>
+<select class="q2">
+<option value="">Select answer</option>
+<option value="a">A) F=ma</option>
+<option value="b">B) Inertia</option>
+<option value="c">C) Gravity</option>
+</select>
+<p class="answer2" style="color: green; font-weight: bold; display: none;">✅ Correct: B) Inertia</p>
+
+<button type="button" onclick="checkQuiz(this.form)">Check Answers</button>
+</form>
+</div>
+
+<div class="quiz-section">
+<h3>📝 English Quiz</h3>
+<form>
+<p><strong>1. Simile uses:</strong></p>
+<select class="q1">
+<option value="">Select answer</option>
+<option value="a">A) Direct comparison</option>
+<option value="b">B) Like or as</option>
+<option value="c">C) Repetition</option>
+</select>
+<p class="answer1" style="color: green; font-weight: bold; display: none;">✅ Correct: A) Like or as</p>
+
+<p><strong>2. Essay structure (3 parts):</strong></p>
+<select class="q2">
+<option value="">Select answer</option>
+<option value="a">A) Title, abstract, references</option>
+<option value="b">B) Intro, body, conclusion</option>
+</select>
+<p class="answer2" style="color: green; font-weight: bold; display: none;">✅ Correct: A) Intro, body, conclusion</p>
+
+<button type="button" onclick="checkQuiz(this.form)">Check Answers</button>
+
+</form>
+</div>
+
+<div class="quiz-section">
+<h3>📜 History Quiz</h3>
+<form>
+<p><strong>1. Declaration year of American Independence:</strong></p>
+<select class="q1">
+<option value="">Select answer</option>
+<option value="a">A) 1492</option>
+<option value="b">B) 1776</option>
+<option value="c">C) 1945</option>
+</select>
+<p class="answer1" style="color: green; font-weight: bold; display: none;">✅ Correct: A) 1776</p>
+
+<p><strong>2. Ancient Greece democracy:</strong></p>
+<select class="q2">
+<option value="">Select answer</option>
+<option value="a">A) Sparta</option>
+<option value="b">B) Athens</option>
+</select>
+<p class="answer2" style="color: green; font-weight: bold; display: none;">✅ Correct: B) Athens</p>
+
+<button type="button" onclick="checkQuiz(this.form)">Check Answers</button>
+</form>
+</div>
+
+<button onclick="scrollToTop()">Top</button>
+
+</section>
+<a href="index.html" style="margin-left: 52rem;"><button style="padding: 1.2rem 3rem; font-size: 1.2rem;">← Back to Home</button></a> <br> <br>
+
+<footer>
+<p>© 2026 EduLearn | Practice makes perfect</p>
+</footer>
+
+<script>
+function scrollToTop() {
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+function checkQuiz(form) {
+  const selects = form.querySelectorAll('select');
+  selects.forEach((select, index) => {
+    const answer = form.querySelectorAll('.answer' + (index + 1))[0];
+    const correctValues = ['b', 'b', 'a', 'a', 'b', 'a', 'a', 'a']; // Math, Science, English, History
+    if (select.value === correctValues[index]) {
+      answer.style.display = 'block';
+      answer.innerHTML = '✅ Correct!';
+    } else {
+      answer.style.display = 'block';
+      answer.innerHTML = '❌ Try again';
+      answer.style.color = 'red';
+    }
+  });
+}
+
+</script>
+</body>
+</html>
+

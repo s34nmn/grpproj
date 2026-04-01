@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduLearn Books & Topics Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1><a href="index.html">EduLearn</a></h1><nav>
+<nav>
+<a href="index.html">Home</a>
+<a href="allsubjects.html">Subjects</a>
+<a href="resources/allresources.html">Resources</a>
+<a href="people/alllegends.html">People</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>📚 Books & Topics Collection</h2>
+<p>Explore lessons, build skills, and succeed in your journey—for free.</p>
+</section>
+
+<section class="cards">
+<div class="card">
+<h3>📖 Algebra Reference</h3>
+<p>Complete formulas, examples, and solved problems from all algebra topics</p>
+<a href="subjects/algebra.html">Open Algebra Book</a>
+</div>
+
+<div class="card">
+<h3>🔬 Physics Compendium</h3>
+<p>All physics laws, equations, experiments covered in detailed reference format</p>
+<a href="science/physics.html">Open Physics Book</a>
+</div>
+
+<div class="card">
+<h3>🌍 History Timeline</h3>
+<p>Comprehensive chronological guide through ancient to modern history</p>
+<a href="history/ancient.html">Open History Book</a>
+</div>
+
+<div class="card">
+<h3>📚 Complete Study Guide</h3>
+<p>All study techniques, tools, and learning strategies compiled</p>
+<a href="resources/study-tips.html">Open Study Book</a>
+</div>
+</section>
+
+<section class="content">
+<h3>Library Feedback</h3>
+<form action="feedback-success.html" method="get">
+<label for="book">Topic/Book:</label>
+<select id="book" name="book">
+<option value="">Select...</option>
+<option>Algebra Reference</option>
+<option>Physics Compendium</option>
+<option>History Timeline</option>
+<option>Complete Study Guide</option>
+</select>
+
+<label for="feedback">Your Feedback:</label>
+<textarea id="feedback" name="feedback" rows="4" placeholder="How useful was the content? Suggestions?"></textarea>
+
+<button type="submit">Send Feedback</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 EduLearn Library</p>
+</footer>
+</body>
+</html>
+
